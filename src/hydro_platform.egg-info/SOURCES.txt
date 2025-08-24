@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/hydro_platform/__init__.py
+src/hydro_platform/cli.py
+src/hydro_platform.egg-info/PKG-INFO
+src/hydro_platform.egg-info/SOURCES.txt
+src/hydro_platform.egg-info/dependency_links.txt
+src/hydro_platform.egg-info/top_level.txt
